@@ -8,7 +8,7 @@ API de Web Services RESTful desenvolvida com Java, Spring Boot e JPA/Hibernate. 
 * **Hibernate**
 * **Banco de Dados H2** (Ambiente de testes)
 * **PostgreSQL** (Ambiente de produção)
-* **Maven**
+* **Gradle**
 * **Postman** (Testes de requisições da API)
 
 ## Arquitetura do Projeto
@@ -46,7 +46,7 @@ O sistema gerencia as seguintes entidades principais e seus relacionamentos:
 ## Como Executar Localmente
 1. Clone este repositório:
    ```bash
-   git clone https://github.com
+   git clone https://github.com/EdisonFMoreira/springboot-order-api
    ```
 2. Abra o projeto na sua IDE Java de preferência (IntelliJ IDEA, Eclipse ou VS Code).
 3. Execute a classe principal `CourseApplication.java`.
